@@ -1,3 +1,3 @@
-Semana 28 (23/11 a 27/11/2026) NAO RENDERIZADA - sem arte nova em imagens 365.
-Pasta criada vazia de proposito: o publisher ve semana28 como a mais recente e nao republica Reel velho.
-Assim que as 5 artes de semana28\ARTES_PENDENTES_semana28.md forem salvas, rodar o pipeline (Kokoro + build_reel).
+Semana 29 (30/11 a 04/12/2026) NAO RENDERIZADA - sem arte nova em imagens 365.
+Pasta criada vazia de proposito: o publisher ve semana29 como a mais recente e nao republica Reel velho.
+Assim que as 5 artes de semana29\ARTES_PENDENTES_semana29.md forem salvas, rodar o pipeline (Kokoro + build_reel).
